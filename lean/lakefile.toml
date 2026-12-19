@@ -1,0 +1,5 @@
+name = "whos_on_first"
+defaultTargets = ["WhosOnFirst"]
+
+[[lean_lib]]
+name = "WhosOnFirst"

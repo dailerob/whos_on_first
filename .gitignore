@@ -1,0 +1,14 @@
+# Lean
+lean/.lake/
+# Rocq
+*.vo
+*.vok
+*.vos
+*.glob
+*.aux
+.lia.cache
+.nia.cache
+# Bazel / Rattle
+bazel-*
+# Handoff reproduction output
+handoff/rebuilt/

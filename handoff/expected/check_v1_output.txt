@@ -1,0 +1,16 @@
+
+== ALL 20 LINES: each speaker's own lines, by lexicon pair
+Abbott=N Costello=N: fails; A fails [], C fails ['a', 'b', 'c', 'd']
+Abbott=N Costello=Q: fails; A fails [], C fails [20]
+Abbott=Q Costello=N: fails; A fails [1, 2, '3r', 4, 5, 6, 7, '8r', '9r', '10r', '11r', '12r', '13r', '14r', 16, 18, '19r', '20r'], C fails ['a', 'b', 'c', 'd']
+Abbott=Q Costello=Q: fails; A fails [1, 2, '3r', 4, 5, 6, 7, '8r', '9r', '10r', '11r', '12r', '13r', '14r', 16, 18, '19r', '20r'], C fails [20]
+
+== LINES 1-19: each speaker's own lines, by lexicon pair
+Abbott=N Costello=N: fails; A fails [], C fails ['a', 'b', 'c', 'd']
+Abbott=N Costello=Q: CONSISTENT; A fails [], C fails []
+Abbott=Q Costello=N: fails; A fails [1, 2, '3r', 4, 5, 6, 7, '8r', '9r', '10r', '11r', '12r', '13r', '14r', 16, 18, '19r'], C fails ['a', 'b', 'c', 'd']
+Abbott=Q Costello=Q: fails; A fails [1, 2, '3r', 4, 5, 6, 7, '8r', '9r', '10r', '11r', '12r', '13r', '14r', 16, 18, '19r'], C fails []
+
+== How each man's lexicon scores the OTHER man's lines
+Abbott (N) hears Costello: ill-formed/contradictory [('a', 'I want you to tell me the names'), ('b', "I mean the fellow's name"), ('c', "all I'm trying to find out is ... name"), ('d', 'whoever it is grabs the ball')] | already answered: [3, 8, 9, 10, 11, 12, 13, 14, 17, 19] | 1B settled: True
+Costello (Q) hears Abbott: 18 of 18 moves fail | 1B settled: False
